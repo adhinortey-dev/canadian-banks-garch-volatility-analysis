@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Local/system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary outputs
+*.log
+tmp/
+temp/
